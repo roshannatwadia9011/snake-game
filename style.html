@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Snake.io - Fun Snack.io Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<div class="card">
+<!-- LEFT PANEL (UI) -->
+<div class="panel" aria-hidden="false">
+<div class="title">
+<h1>Snake Game</h1>
+<p class="muted">PROJECT:- SNAKE GAME <br>
+DEPARTMENT :- ARTIFICIAL INTELLIGENCE & DATA SCIENCE
+SECTION :- C
+</p>
+</div>
+<!-- PLAYER NAME INPUT ADDED -->
+<div class="row" style="margin-bottom:10px;">
+<div class="stat">
+<small class="muted">Enter Player Name</small>
+<input id="playerName" type="text" placeholder="Your Name..." style="
+width:100%;padding:8px;border-radius:6px;border:1px solid #aaa;
+">
+</div>
+</div>
+<div class="controls">
+<div class="row">
+<div class="stat">
+<small class="muted">Score</small>
+<strong id="ui-score">0</strong>
+</div>
+<div class="stat">
+<small class="muted">High Score</small>
+<strong id="ui-high">0</strong>
+</div>
+<div style="display:flex;align-items:center;gap:8px;">
+<button id="startBtn" class="big-btn">Start Game</button>
+</div>
+</div>
+<div class="row">
+<div class="stat">
+<small class="muted">Speed</small>
+<div style="display:flex;gap:8px;align-items:center;">
+<input id="speedRange" type="range" min="4" max="16" step="1" value="8" />
+<small id="speedVal" class="muted">8</small>
+</div>
+</div>
+<div style="text-align:right">
+<button id="wrapBtn" class="small">Wall Collisions: On</button>
+</div>
+</div>
+<div class="row" style="align-items:center;gap:12px;">
+<div class="stat">
+<small class="muted">Snake Color</small>
+<div style="display:flex;gap:8px;align-items:center;">
+<input id="snakeColor1" type="color" title="Primary snake color" />
+<input id="snakeColor2" type="color" title="Secondary snake color" />
+</div>
+</div>
+<div style="text-align:right;display:flex;gap:8px;align-items:center;justify-content:flex-end;">
+<button id="resetColors" class="small">Reset Colors</button>
+</div>
+</div>
+<div style="margin-top:8px;">
+<small class="muted">Controls: Arrow keys / WASD — <strong>P</strong> to pause</small>
+</div>
+<div class="footer-note">
+<div id="submitted-to">
+<strong>SUBMITTED TO:-</strong> ER. MANISH DWIVEDI
+</div>
+<div id="submitted-by" style="margin-top:15px;">
+<strong>SUBMITTED BY:-</strong> <br><br>
+SUFIYAN KHAN (24EARAD156) <br>
+SHOEB KHAN (24EARAD151) <br>
+ROSHAN JAT (24EARAD143) <br>
+SUFIYAN NAGORI (24EARAD157) <br>
+RISHABH SHARMA (24EARAD138) <br>
+</div>
+</div>
+</div>
+</div>
+<!-- RIGHT STAGE -->
+<div class="stage">
+<div class="canvas-wrap">
+<div class="hud">
+<div class="pill"><span class="score-dot"></span> <span id="hud-score" style="font-weight:800;margin-left:6px;">0</span></div>
+</div>
+<canvas id="game" width="640" height="640" tabindex="0"></canvas>
+<!-- touch controls -->
+<div class="touch-controls" aria-hidden="false">
+<div class="dpad">
+<div></div>
+<button data-dir="up">▲</button>
+<div></div>
+<button data-dir="left">◀</button>
+<div></div>
+<button data-dir="right">▶</button>
+<div></div>
+<button data-dir="down">▼</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script src="style.js"></script>
+</body>
+</html>
